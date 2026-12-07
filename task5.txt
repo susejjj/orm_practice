@@ -1,0 +1,7 @@
+-- Задание 1, пункт 5. Вариант 3: "Книги, которые хочется прочитать"
+-- Добавить 3 книги в личную подборку book_selection.
+-- Реальные ID из каталога:
+
+INSERT INTO book_selection (book_id) VALUES (1);
+INSERT INTO book_selection (book_id) VALUES (15);
+INSERT INTO book_selection (book_id) VALUES (26);
